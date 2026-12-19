@@ -1,4 +1,0 @@
-{
-    "configuration": "FlashFreq=80,PartitionScheme=default,CPUFreq=240,UploadSpeed=921600",
-    "board": "espressif:esp32:lolin32"
-}
