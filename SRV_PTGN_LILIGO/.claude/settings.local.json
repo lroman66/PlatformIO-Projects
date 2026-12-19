@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run:*)",
+      "Bash(/c/Users/lroman/.platformio/penv/Scripts/platformio.exe run:*)",
+      "Bash(~/.platformio/penv/Scripts/pio run:*)",
+      "Read(//c/Users/lroman/.claude/projects/**)",
+      "Read(//c/Users/lroman/.platformio/packages/**)",
+      "Read(//c/Users/lroman/.platformio/**)",
+      "Bash(find C:Userslroman.platformiopackagesframework-arduinoespressif32 -name *.bak -o -name *.orig)",
+      "Bash(find C:Userslroman.platformiopackagesframework-arduinoespressif32 -name IPv6Address*)",
+      "Bash(xargs grep:*)",
+      "Bash(cmd /c \"cd /d C:\\\\Users\\\\lroman\\\\Documents\\\\PlatformIO\\\\Projects\\\\SRV_PTGN_LOLIN32 && C:\\\\Users\\\\lroman\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe run -e lolin32 2>&1\")",
+      "Bash(cmd /c \"C:\\\\Users\\\\lroman\\\\.platformio\\\\penv\\\\Scripts\\\\pio.exe run -e lolin32 -d C:\\\\Users\\\\lroman\\\\Documents\\\\PlatformIO\\\\Projects\\\\SRV_PTGN_LOLIN32\")",
+      "Bash(C:Userslroman.platformiopenvScriptspio.exe run:*)",
+      "Read(//c/Users/lroman/Documents/PlatformIO/Projects/**)",
+      "Bash(cp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_LILIGO/src/main.cpp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/src/main.cpp)",
+      "Bash(cp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_LILIGO/src/RelayControl.cpp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/src/RelayControl.cpp)",
+      "Bash(cp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_LILIGO/src/RelaySchedule.cpp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/src/RelaySchedule.cpp)",
+      "Bash(cp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_LILIGO/include/RelayControl.h /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/include/RelayControl.h)",
+      "Bash(cp /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_LILIGO/include/RelaySchedule.h /c/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/include/RelaySchedule.h)",
+      "Bash(c:/Users/lroman/.platformio/packages/toolchain-riscv32-esp/bin/riscv32-esp-elf-addr2line.exe -e c:/Users/lroman/Documents/PlatformIO/Projects/SRV_PTGN_ESP32C5/.pio/build/esp32c5/firmware.elf -f -C 0x4202b1e2 0x42017fe2)",
+      "Bash(python -m py_compile scripts/custom_targets.py)",
+      "Bash(echo \"EXIT:$?\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\lroman\\Documents\\PlatformIO\\Projects\\SRV_PTGN_ESP32C5"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+# Partition table — LILYGO ESP32 Relay-8 (4MB flash)
+# Layout: 2x OTA (1664KB fiecare) + SPIFFS 640KB
+#
+#   nvs      :   20KB @ 0x9000
+#   otadata  :    8KB @ 0xe000   (gestioneaza care slot OTA e activ)
+#   app0     : 1664KB @ 0x10000  (ota_0 — slot activ dupa flash initial)
+#   app1     : 1664KB @ 0x1b0000 (ota_1 — slot tinta OTA)
+#   spiffs   :  640KB @ 0x350000 (JSON config: schedule, net, auth, manual_override)
+#
+# Spatiu total utilizat: 64 + 1664 + 1664 + 640 = 4032KB din 4096KB
+#
+# Name,   Type, SubType,  Offset,   Size,   Flags
+nvs,      data, nvs,      0x9000,   0x5000,
+otadata,  data, ota,      0xe000,   0x2000,
+app0,     app,  ota_0,    0x10000,  0x1A0000,
+app1,     app,  ota_1,    0x1B0000, 0x1A0000,
+spiffs,   data, spiffs,   0x350000, 0xA0000,
